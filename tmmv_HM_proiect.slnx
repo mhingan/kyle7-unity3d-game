@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="BoundedPaths.Runtime.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="BoundedPaths.Editor.csproj" />
+  <Project Path="URPWizard.csproj" />
+</Solution>
